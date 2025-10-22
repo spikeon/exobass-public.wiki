@@ -38,7 +38,7 @@ TODO: list of links here
 
 ## Step 5: Build and Attach Neck
 
-See [Neck Documentation](../Neck/ASSEMBLY.md)
+See [Neck Documentation](./Neck Assembly)
 
 ## Step 8: Attach WingSet
 
