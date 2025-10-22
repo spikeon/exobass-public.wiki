@@ -20,11 +20,7 @@ See documentation in the head you want to build
 
 See [Assembly | Neck](./Assembly-%7C-Neck)
 
-## Step 4: Tune Neck
-
-See [Fine Tuning | Neck](./Fine-Tuning-%7C-Neck)
-
-## Step 5: Build and Attach WingSet
+## Step 4: Build and Attach WingSet
 
 See documentation in the WingSet you want to build
 
@@ -32,5 +28,5 @@ See documentation in the WingSet you want to build
 
 Note: make sure to feed the wire from the Piezo Mic through the hole to the electronics compartment BEFORE putting any screws into the WingSet.  
 
-## Step 6: Add strings and Nut
+## Step 5: Add strings and Nut
 
