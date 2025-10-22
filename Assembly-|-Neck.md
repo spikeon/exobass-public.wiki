@@ -1,9 +1,5 @@
 > ✏️ For the sake of simplicity, the images in this documentation have been generated on a single fret neck.  Yours will likely be longer. 
 
-# Step 0: Prepare Hardware
-
-- Cut 1000mm M3 Threaded Rods to 655mm length using Bolt Cutters, and file the cut down. 
-
 # Step 1: Insert Heat Set Inserts into Chunk #1
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/neck/Step%201%20-%20HSI.png)
