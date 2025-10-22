@@ -2,8 +2,8 @@
 
 If you didn't purchase the DIY Kit, please complete the following guides first: 
 
-- [Prepare Hardware](./Prepare-Hardware)
-- [Wiring Harness](./Wiring-Harness)
+- [Prepare Hardware](./Assembly-%7C-Prepare-Hardware)
+- [Wiring Harness](./Assembly-%7C-Wiring-Harness)
 - [ExoStrap]([https://](https://makerworld.com/en/models/1516902-exoguitar-strap-nylon#profileId-1589075))
 
 # Assemble Core
