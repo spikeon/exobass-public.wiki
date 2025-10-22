@@ -4,7 +4,7 @@ If you didn't purchase the DIY Kit, please complete the following guides first:
 
 - [Prepare Hardware](./Assembly-%7C-Prepare-Hardware)
 - [Wiring Harness](./Assembly-%7C-Wiring-Harness)
-- [ExoStrap]([https://](https://makerworld.com/en/models/1516902-exoguitar-strap-nylon#profileId-1589075))
+- [ExoStrap](https://makerworld.com/en/models/1516902-exoguitar-strap-nylon#profileId-1589075)
 
 # Step 1: Assemble Bridge
 
