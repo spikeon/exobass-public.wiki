@@ -18,11 +18,11 @@ See documentation in the head you want to build
 
 ## Step 3: Build and Attach Neck
 
-See [Assembly | Neck](./Assembly-7C-Neck)
+See [Assembly | Neck](./Assembly-%7C-Neck)
 
 ## Step 4: Tune Neck
 
-See [Fine Tuning | Neck](./Fine-Tuning-7C-Neck)
+See [Fine Tuning | Neck](./Fine-Tuning-%7C-Neck)
 
 ## Step 5: Build and Attach WingSet
 
