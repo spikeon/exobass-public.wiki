@@ -18,6 +18,6 @@ Using a little glue, install the Splash color
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/head/hipbone/Step%204%20-%20Tuners.png)
 
-# Step 5 - Attach to Core
+# Step 5 - Attach to 2020 with M6x20
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/head/hipbone/Step%205%20-%20Attach%20to%202020.png)
