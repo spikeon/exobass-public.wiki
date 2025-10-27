@@ -42,3 +42,12 @@ The entire core can be printed on the A1 Mini; but keep in mind that the only re
 
 I am a huge fan of [3D Fuel PCTG](https://amzn.to/4quwp2a)
 
+# Can I create a Head or WingSet for The ExoBass and release it?
+
+Yes!  I would love it if you did!  However, you can only release the Head / WingSet files you create and you must link to the CrowdFunding Campaign for how people can get access to the Core.  
+
+Here are some Template files for you to get started: 
+
+- [Head Base](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20Head%20Base%20-%20v2.1.2.step)
+- [WingSet - Starter Negatives](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20WingSet%20-%20Starter%20Negatives.step)
+- [Core 2020](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%202020.step)
