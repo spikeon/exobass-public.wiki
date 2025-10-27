@@ -13,6 +13,6 @@
 ![](https://github.com/spikeon/exobass-public/blob/main/images/head/loop/Step%203c%20-%20Tuners.png)
 ![](https://github.com/spikeon/exobass-public/blob/main/images/head/loop/Step%203d%20-%20Screws.png)
 
-# Step 4 - Attach to Core
+# Step 4 - Attach to 2020 with M6x20
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/head/loop/Step%204%20-%20Attach%20to%20Core.png)
