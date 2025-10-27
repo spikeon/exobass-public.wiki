@@ -44,7 +44,13 @@ I am a huge fan of [3D Fuel PCTG](https://amzn.to/4quwp2a)
 
 # Can I create a Head or WingSet for The ExoBass and release it?
 
-Yes!  I would love it if you did!  However, you can only release the Head / WingSet files you create and you must link to the CrowdFunding Campaign for how people can get access to the Core.  
+Yes!  I would love it if you did!  
+
+However, there are some rules: 
+
+- You can only release the Head / WingSet files you create and you must link to the CrowdFunding Campaign for how people can get access to the Core.  
+- If you want to make Remixes of any of the core files, please send them to me so I can release them under the campaign.  
+- You must use the "ExoBass" name in your model's titles. 
 
 Here are some Template files for you to get started: 
 
