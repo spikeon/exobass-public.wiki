@@ -1,2 +1,3 @@
 # Table of Contents
-[Assembly](./Assembly)
+- [Assembly](./Assembly)
+- [Gallery](./Gallery)
