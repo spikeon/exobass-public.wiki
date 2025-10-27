@@ -29,3 +29,16 @@ All files are provided as .3mf files which have been plated and configured.  How
 - Walls: 3
 - Infill: 25% Adaptive Cubic
 - Layer Height: 0.28
+
+# I have an A1 Mini, Can I print the ExoBass?
+
+Yes, but you will be severely limited in your options.  For structural reasons, not every WingSet can be chopped up enough to fit on an A1 Mini.  Currently, the WingSets that can be printed on the Mini are: 
+
+- [Hollow](./Assembly-%7C-WingSet-%7C-Hollow)
+
+The entire core can be printed on the A1 Mini; but keep in mind that the only recommended filament for the [Tensioned Parts](#what-is-a-tensioned-part) is PCTG. 
+
+# What PCTG Do you recommend?
+
+I am a huge fan of [3D Fuel PCTG](https://amzn.to/4quwp2a)
+
