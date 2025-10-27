@@ -8,7 +8,10 @@ If you didn't purchase the DIY Kit, please complete the following guides first:
 
 # Step 1: Assemble Bridge
 
-See the [Assembly | Bridge](./Assembly-%7C-Bridge) page.
+See the documentation for the bridge: 
+
+- [4 String](./Assembly-%7C-Bridge-4-String)
+- [5 String](./Assembly-%7C-Bridge-5-String)
 
 # Step 2: Build and Attach Head
 
