@@ -14,7 +14,9 @@ See the [Assembly | Bridge](./Assembly-%7C-Bridge) page.
 
 See documentation in the head you want to build
 
-> **TODO:** _list of links here_
+- [Loop](./Assembly-%7C-Head-%7C-Loop)
+- [Exploder](./Assembly-%7C-Head-%7C-Exploder)
+- [HipBone](./Assembly-%7C-Head-%7C-HipBone)
 
 # Step 3: Build and Attach Neck
 
@@ -24,7 +26,12 @@ See [Assembly | Neck](./Assembly-%7C-Neck)
 
 See documentation in the WingSet you want to build
 
-> **TODO:** _list of links here_
+- [CW2](./Assembly-%7C-WingSet-%7C-CW2)
+- [HexSplat](./Assembly-%7C-WingSet-%7C-Hex-Splat)
+- [HipBone](./Assembly-%7C-WingSet-%7C-HipBone)
+- [Hollow](./Assembly-%7C-WingSet-%7C-Hollow)
+- [Bass of Spades](./Assembly-%7C-WingSet-%7C-Bass-of-Spades)
+
 
 Note: make sure to feed the wire from the Piezo Mic through the hole to the electronics compartment BEFORE putting any screws into the WingSet.  
 
