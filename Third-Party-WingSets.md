@@ -2,4 +2,4 @@ This is a collection of all of the WingSets that have been created for ExoBass t
 
 - [NerdBird - Hasselhoff](./Third-Party-WingSets-%7C-Hasselhoff-Nerd)
 - [The Bearded Printer - Untitled](./Third-Party-WingSets-%7C-Untitled-Bearded-Printer)
-- [ricky.svg - Untitled](./Third-Party-WingSets-%7C-Untitled-ricky.svg)
+- [ricky.svg - Untitled](./Third-Party-WingSets-%7C-Untitled-riccky.svg)
