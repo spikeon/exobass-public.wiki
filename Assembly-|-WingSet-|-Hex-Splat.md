@@ -1,5 +1,7 @@
 > ⚠️ This wing set is a prototype and is not as polished as the others.   Assemble at your own risk. 
 
+> ℹ️ This wing set requires a 2020 cut to 970mm and not 930mm
+
 # Step 1: Heat Set Inserts
 
 Using a soldering iron, insert the top and bottom heat set inserts
