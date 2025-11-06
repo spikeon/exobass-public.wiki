@@ -4,7 +4,7 @@ These steps can be skipped if you purchased the DIY Kit.
 
 ## Step 1: Cut 2020
 
-Using a Chop Saw or a Hack Saw, cut the 2020 to 970mm length.
+Using a Chop Saw or a Hack Saw, cut the 2020 to 930mm length.
 
 ## Step 2: Tap 2020
 
