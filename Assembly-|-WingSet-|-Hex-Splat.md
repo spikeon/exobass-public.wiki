@@ -30,3 +30,8 @@ Put together the Strap mount assemblies
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/hex-splat/Step%205a%20-%20Electronics.png)
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/hex-splat/Step%205b%20-%20Electronics%202%20electric%20jiggaloo.png)
+
+# Step 6: Optional Pickups
+
+If you would like to attach either the Lace Ultra Thin Pickup or the Over String Pickup Mount to this WingSet, you will need to print and install the [Pickup Core](./Assembly-%7C-Pickup-Core). 
+
