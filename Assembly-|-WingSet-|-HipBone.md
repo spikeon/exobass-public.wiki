@@ -42,3 +42,8 @@ Using super glue, put all of the body pieces together.
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/hipbone/Step%206a%20-%20Top%20Strap%20Mount.png)
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/hipbone/Step%206b%20-%20Bottom%20Strap%20Mount.png)
+
+# Step 7: Install Pickup
+
+- [Install Ultra Thin Lace Pickup](./Assembly-%7C-Lace-Pickup)
+- [Install Over String Pickup Mount](./Assembly-%7C-Over-String-Pickup-Mount)
