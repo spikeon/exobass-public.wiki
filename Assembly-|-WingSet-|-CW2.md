@@ -1,6 +1,12 @@
-# Step 1: Insert Strap Connector Heat Set Inserts
+# Step 1a: Insert Strap Connector Heat Set Inserts
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/cw2/Step%201%20-%20Heat%20Set%20Inserts.png)
+
+# Step 1b: Insert Pickup Mount Heat Set Inserts
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/cw2/Step%201b%20-%20Insert%20HSI.png)
+
+ℹ️ This is optional, if you don't want to use the Over String Pickup Mount or the Lace Ultra Thin Pickup you can skip this step. 
 
 Using a soldering iron, insert the Strap Connector Heat Set Inserts.
 
