@@ -16,5 +16,5 @@ The pickup core is to allow for mounting either the Over String Pickup Mount or 
 
 # Step 4: Install Pickup
 
-- [Install Ultra Thin Lace Pickup]()
-- [Install Over String Pickup Mount]()
+- [Install Ultra Thin Lace Pickup](https://github.com/spikeon/exobass-public/wiki/Assembly-%7C-Lace-Pickup)
+- [Install Over String Pickup Mount](https://github.com/spikeon/exobass-public/wiki/Assembly-%7C-Over-String-Pickup-Mount)
