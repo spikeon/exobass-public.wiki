@@ -26,3 +26,7 @@
 # Step 6: Cover Control Panel
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/hollow/Step%206%20-%20Cover%20control%20panel.png)
+
+# Step 7: Optional Pickups
+
+If you would like to attach either the Lace Ultra Thin Pickup or the Over String Pickup Mount to this WingSet, you will need to print and install the [Pickup Core](./Assembly-%7C-Pickup-Core). 
