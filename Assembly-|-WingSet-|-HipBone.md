@@ -1,6 +1,12 @@
-# Step 1: Heat Set Inserts
+# Step 1a: Insert Strap Mount Heat Set Inserts
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/hipbone/Step%201%20-%20Strap%20Mount%20HSI.png)
+
+# Step 1b: Insert Pickup Mount Heat Set Inserts
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/hipbone/Step%201b%20-%20Pickup%20HSI.png)
+
+ℹ️ This is optional, if you don't want to use the Over String Pickup Mount or the Lace Ultra Thin Pickup you can skip this step. 
 
 # Step 2: Glue body together
 
