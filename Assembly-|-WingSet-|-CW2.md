@@ -48,3 +48,7 @@ Then screw it all together using the BT3x20 screws
 
 ## Step 8b: Instal bottom Strap Button
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wing-sets/cw2/Step%208b%20-%20Bottom%20Knob.png)
+
+# Step 9: Install Pickup (Optional)
+- [Install Ultra Thin Lace Pickup](./Assembly-%7C-Lace-Pickup)
+- [Install Over String Pickup Mount](./Assembly-%7C-Over-String-Pickup-Mount)
