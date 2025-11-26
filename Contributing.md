@@ -65,7 +65,18 @@ In my example, I will be splitting the WingSet in half at the point that the Hea
 
 ## Step 4 - Control Panel 
 
-Design your control panel.  Wires from the bridge need to be able to get to the control panel, so make sure you put in voids for cables to run through.  I suggest that these channels be 12mm in diameter so you can pass through cables with plugs on the end. 
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%204%20-%20Control%20Panel.png)
+
+Design your control panel.  
+
+For the jack you should use 12mm holes through 2mm of material with 25mm of diameter free on the back of it.  
+
+For the pickups you should use 7mm holes through 2-5mm of material.  Make sure they are at least 30mm apart and not in the way of the jack. 
+
+Make sure to leave yourself a cavity for you to put the extra wire into. 
+
+### Step 4b - Wire Channels
+Wires from the bridge need to be able to get to the control panel, so make sure you put in voids for cables to run through.  I suggest that these channels be 12mm in diameter so you can pass through cables with plugs on the end. 
 
 ## Step 5 - Strap Mounts
 
@@ -84,6 +95,8 @@ Put in your Strap Mounts.  This consists of a M3 Flanged Heat Set Insert and a M
 ## Step 6 - Chunkitize
 
 Break apart all of the large models into pieces that will fit on a 250x250x240 build area.  You are welcome to go the extra mile and make sure it works on an A1 Mini, but this makes it far more difficult.  
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%206%20-%20Chunky.png)
 
 # Step 6 - Finesse 
 
