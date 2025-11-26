@@ -136,6 +136,8 @@ Then Print your design!  Make note of any parts that come off of the bed or warp
 
 Finally, Assemble your design. Make notes of ANY issues you come across during assembly, no matter how minor.  Also, it's a good idea to document how you assemble it as you're assembling it. 
 
+[Example Wing Set Plated](https://github.com/spikeon/exobass-public/blob/main/example-models/Example%20Wing%20Set%20-%20XPA.3mf)
+
 ## Step 10 - Final Adjustments
 
 Using your notes, make changes to the models.  Then plate the new models and make any needed changes to the brims.  
