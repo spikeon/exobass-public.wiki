@@ -69,7 +69,7 @@ Design your control panel.  Wires from the bridge need to be able to get to the 
 
 ## Step 5 - Strap Mounts
 
-Put in your Strap Mounts.  This consists of a M3 Flanged Heat Set Insert and a M3x16 SHCS. You can use [these models]() to put in one like the one that was used in HipBone.  
+Put in your Strap Mounts.  This consists of a M3 Flanged Heat Set Insert and a M3x16 SHCS. You can use [these models](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20Strap%20Mount%20v3.step) to put in one like the one that was used in HipBone.  
 
 ### Step 5a - Pull in Strap Mount and Negative
 
@@ -83,10 +83,16 @@ Put in your Strap Mounts.  This consists of a M3 Flanged Heat Set Insert and a M
 
 ## Step 6 - Chunkitize
 
-Break apart all of the large models into pieces that will fit on a 250x250x240 build area.  You are welcome to go the extra mile and make sure it works on an A1 Mini, but I won't be going that far here. 
+Break apart all of the large models into pieces that will fit on a 250x250x240 build area.  You are welcome to go the extra mile and make sure it works on an A1 Mini, but this makes it far more difficult.  
 
-# Step 6 - Bring it all back together
+# Step 6 - Finesse 
 
-Come up with a solution to re-attach all of the chunks to each other in a sturdy way.  You can do this however you want.  You can use screws (CW2), Dowel Pins (Bass of Spades), Just plain Glue with indexing inserts (HipBone), or anything else you want.   
+At this point, I always go through and think about how I'm going to end up orienting these pieces on the build plate and then 
+
+# Step 7 - Bring it all back together
+
+Come up with a solution to re-attach all of the chunks to each other in a sturdy way.  You can do this however you want.  You can use screws (CW2), Dowel Pins (Bass of Spades), Just plain Glue with indexing inserts (HipBone), or anything else you want. 
 
 # How to Create a Head
+
+Coming Soon!
