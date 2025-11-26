@@ -1,0 +1,82 @@
+Some people ask: Can I create a Head or WingSet for The ExoBass and release it?
+
+The answer is: Yes! I would love it if you did!
+
+_However_, there are some rules:
+
+You can only release the Head / WingSet files you create and you must link to the CrowdFunding Campaign for how people can get access to the Core.
+If you want to make Remixes of any of the core files, please send them to me so I can release them under the campaign.
+You must use the "ExoBass" name in your model's titles.
+Here are some Template files for you to get started:
+
+[Head Base](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20Head%20Base%20-%20v2.1.2.step)
+[WingSet - Starter Negatives](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20WingSet%20-%20Starter%20Negatives.step)
+[Core 2020](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%202020.step)
+
+# How to Create a Wing Set
+
+## Step 1: Design your WingSet
+
+Let's say you're designing a new WingSet.  This guide will start from the point in the process where you have designed it and we will work on adapting it for ExoBass.  Here is your WingSet:
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%201a%20-%20Create%20your%20base%20WingSet.png)
+
+First, bring in the Reserved Airspace and the Negative: 
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%201b%20-%20Relative%20Positions%20of%20Reserved%20Airspace%20and%20Negative.png)
+
+Position them so that the Bridge and Neck are where you want them to be, and that that the bottom of the reserved airspace is touching the face of your bass. 
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%201c%20-%20You%20can%20use%20Reserved%20Airspace.png)
+
+## Step 2: Subtract Negative
+
+Make sure your negative is in the correct position. 
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%202a%20-%20Position%20Negative.png)
+
+Then subtract it from your WingSet
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%202b%20-%20Subtract%20Negative.png)
+
+## Step 3: Ensure Access to Core Interfaces
+
+There are a couple of important interfaces that you need to maintain access too:  
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%203a%20-%20Ensure%20access%20to%20Core%20Interfaces.png)
+
+### Step 3a - Ensure Access to Mounting Screws
+
+The first is the Mounting Screws that attach the core to the 2020.  These need to be accessible up until the WingSet is attached to the core, and can be covered after that if you so desire. The access to these must be reachable with a screwdriver.  
+
+There are 6 on the back and one on the bottom. 
+
+Since the example WingSet is 40mm Thick, this lines up perfectly with the ones on the back, but we need to allow access to the one on the bottom:
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%203b%20-%20Core%20Interfaces%20-%20Bottom.png)
+
+### Step 3b - Ensure Access to Heat Set Inserts
+The second is the Heat Set Inserts that the pickups attach too. They only need to be accessible after printing so that the inserts can be installed.
+
+In my example, I will be splitting the WingSet in half at the point that the Heat Set Inserts need to be installed.  I will later use screws to attach the front and back to each other. 
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%203c%20-%20Core%20Interfaces%20-%20Heat%20Set%20Inserts%20-%20Part%201.png)
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%203d%20-%20Core%20Interfaces%20-%20Heat%20Set%20Inserts%20-%20Part%202.png)
+
+## Step 4 - Control Panel 
+
+Design your control panel.  Wires from the bridge need to be able to get to the control panel, so make sure you put in voids for cables to run through.  I suggest that these channels be 12mm in diameter so you can pass through cables with plugs on the end. 
+
+## Step 5 - Strap Mounts
+
+Put in your Strap Mounts.  This consists of a M3 Flanged Heat Set Insert and a M3x16 SHCS. You can use [these models]() to put in one like the one that was used in HipBone.  
+
+## Step 6 - Chunkitize
+
+Break apart all of the large models into pieces that will fit on a 250x250x240 build area.  You are welcome to go the extra mile and make sure it works on an A1 Mini, but I won't be going that far here. 
+
+# Step 6 - Bring it all back together
+
+Come up with a solution to re-attach all of the chunks to each other in a sturdy way.  You can do this however you want.  You can use screws (CW2), Dowel Pins (Bass of Spades), Just plain Glue with indexing inserts (HipBone), or anything else you want.   
+
+# How to Create a Head
