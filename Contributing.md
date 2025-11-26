@@ -71,6 +71,16 @@ Design your control panel.  Wires from the bridge need to be able to get to the 
 
 Put in your Strap Mounts.  This consists of a M3 Flanged Heat Set Insert and a M3x16 SHCS. You can use [these models]() to put in one like the one that was used in HipBone.  
 
+### Step 5a - Pull in Strap Mount and Negative
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%205a%20-%20Pull%20in%20Strap%20Mount%20Negative%20and%20Base.png)
+
+### Step 5b - Subtract Negative from WingSet
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%205b%20-%20Subtract%20Negative.png)
+
+### Step 5c - End Result
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%205c%20-%20End%20Result.png)
+
 ## Step 6 - Chunkitize
 
 Break apart all of the large models into pieces that will fit on a 250x250x240 build area.  You are welcome to go the extra mile and make sure it works on an A1 Mini, but I won't be going that far here. 
