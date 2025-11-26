@@ -170,6 +170,12 @@ You do NOT have to:
 
 ## Step 14 - Done!
 
+### Resources
+
+- [OnShape file for Example WingSet](https://cad.onshape.com/documents/8faa29f72261148d27f51e65/w/6ebc992a4c4cef693e9e14ee/e/33b0395e0df63f6be27d8a74)
+- [.3mf file for Example WingSet]()
+- [BOM for Example Wing Set]()
+- [Assembly Documentation for Example Wing Set]()
 # How to Create a Head
 
 Coming Soon!
