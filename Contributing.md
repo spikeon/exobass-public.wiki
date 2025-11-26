@@ -98,13 +98,59 @@ Break apart all of the large models into pieces that will fit on a 250x250x240 b
 
 ![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%206%20-%20Chunky.png)
 
-# Step 6 - Finesse 
+You may decide to add new hardware for this part.  If you do, make sure to release an itemized BOM with your WingSet that has links people can go to to get the parts.  Also, make sure to send this to Spikeon Studio so they can add these items to the DIY kits. 
 
-At this point, I always go through and think about how I'm going to end up orienting these pieces on the build plate and then 
+# Step 7 - Finesse 
 
-# Step 7 - Bring it all back together
+At this point, I always go through and think about how I'm going to end up orienting these pieces on the build plate and then make sure the faces that touch the build plate don't have any sharp edges. This will save you time when printing as the toolhead won't have to stop as many times and will also help your large parts stay attached to the bed. 
+
+![](https://github.com/spikeon/exobass-public/blob/main/images/wingset-design/Step%207%20-%20Finnesse.png)
+
+# Step 8 - Bring it all back together
 
 Come up with a solution to re-attach all of the chunks to each other in a sturdy way.  You can do this however you want.  You can use screws (CW2), Dowel Pins (Bass of Spades), Just plain Glue with indexing inserts (HipBone), or anything else you want. 
+
+# Step 9 - Plate, print, assemble
+
+First make sure you have a note pad handy and a fresh page titled "Issues with [WingSet Name]" ready to go. 
+
+Plate your design in Bambu Studio.  Make sure to use AT LEAST 5 walls, 7 top surfaces, 7 bottom surfaces, and 55% Adaptec Cubic Infill for strength. 
+
+Then Print your design!  Make note of any parts that come off of the bed or warp so you can make sure to add brims to them in the final .3mf file.
+
+Finally, Assemble your design. Make notes of ANY issues you come across during assembly, no matter how minor.  Also, it's a good idea to document how you assemble it as you're assembling it. 
+
+# Step 10 - Final Adjustments
+
+Using your notes, make changes to the models.  Then plate the new models and make any needed changes to the brims.  
+
+Repeat steps 9 and 10 until no more adjustments need to be made. 
+
+# Step 11 - BOM
+
+Create a BOM for your wingset that includes any hardware added in Step 8 as well as: 
+
+|Qty|Name|Url|
+|:--|:--|:--|
+|14|M3x5x4 Heat Set Inserts|[Amazon](https://amzn.to/42KpQON)|
+|6|M5x20 BHCS|[Amazon](https://amzn.to/3WJBDt7)|
+|1|M6x20 SHCS|[Amazon](https://amzn.to/3WKMoeK)|
+
+# Step 12 - Documentation
+
+Create a step-by-step documentation guide (like this one) with detailed steps for how to assemble.  Provide either pictures or exploded views of each step.  
+
+# Step 13 - Release
+
+Release the files wherever you want, just follow these rules: 
+- You must title your release with the prefix "ExoBass - "
+- At the top of your description you must link to the [ExoBass campaign page](https://makerworld.com/en/crowdfunding/68-exobass) and let people know that they can get the core files for the bass there.  
+
+You do NOT have to: 
+- Mark your project as a Remix of ExoBass
+- Send Spikeon Studio buckets of money (unless you really want too)
+
+# Step 14 - Done!
 
 # How to Create a Head
 
