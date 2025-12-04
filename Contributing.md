@@ -177,7 +177,7 @@ You do NOT have to:
 - [.3mf file for Example WingSet](https://github.com/spikeon/exobass-public/blob/main/example-models/Example%20Wing%20Set%20-%20XPA.3mf)
 - [BOM for Example Wing Set](https://github.com/spikeon/exobass-public/blob/main/example-models/BOM.txt)
 - [Assembly Documentation for Example Wing Set](https://github.com/spikeon/exobass-public/blob/main/example-models/Assembly.md)
-- [MakerWorld Listing]()
+- [MakerWorld Listing](https://makerworld.com/en/models/2075849-exobass-example-wingset#profileId-2242501)
 
 # How to Create a Head
 
