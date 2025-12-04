@@ -9,9 +9,10 @@ If you want to make Remixes of any of the core files, please send them to me so 
 You must use the "ExoBass" name in your model's titles.
 Here are some Template files for you to get started:
 
-[Head Base](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20Head%20Base%20-%20v2.1.2.step)
-[WingSet - Starter Negatives](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20WingSet%20-%20Starter%20Negatives.step)
-[Core 2020](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%202020.step)
+- [Head Base](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20Head%20Base%20-%20v2.1.2.step)
+- [WingSet - Starter Negatives](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20WingSet%20-%20Starter%20Negatives.step)
+- [Core 2020](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%202020.step)
+- [Control Panel](https://github.com/spikeon/exobass-public/blob/main/starter-models/ExoBass%20-%20Control%20Panel%20Negative.step)
 
 # How to Create a Wing Set
 
@@ -173,9 +174,11 @@ You do NOT have to:
 ### Resources
 
 - [OnShape file for Example WingSet](https://cad.onshape.com/documents/8faa29f72261148d27f51e65/w/6ebc992a4c4cef693e9e14ee/e/33b0395e0df63f6be27d8a74)
-- [.3mf file for Example WingSet]()
-- [BOM for Example Wing Set]()
-- [Assembly Documentation for Example Wing Set]()
+- [.3mf file for Example WingSet](https://github.com/spikeon/exobass-public/blob/main/example-models/Example%20Wing%20Set%20-%20XPA.3mf)
+- [BOM for Example Wing Set](https://github.com/spikeon/exobass-public/blob/main/example-models/BOM.txt)
+- [Assembly Documentation for Example Wing Set](https://github.com/spikeon/exobass-public/blob/main/example-models/Assembly.md)
+- [MakerWorld Listing]()
+
 # How to Create a Head
 
 Coming Soon!
